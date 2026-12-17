@@ -1,0 +1,41 @@
+teams:
+  - name: lfdt-staff
+    maintainers:
+      - jwagantall
+      - ryjones
+    members: []
+  - name: multipaz-maintainers
+    maintainers:
+      - davidz25
+    members:
+      - dyiop
+      - dzuluaga
+      - GarethCOliver
+      - hanluOMH
+      - saurabhgoyal7872
+      - TheBlackBit
+      - VishnuSanal
+  - name: robots
+    maintainers:
+      - LF-Europe
+      - lfdt-bot
+      - thelinuxfoundation
+    members: []
+  - name: security-managers
+    maintainers:
+      - ryjones
+    members:
+      - davidz25
+repositories:
+  - name: .github
+    teams:
+      lfdt-staff: maintain
+      multipaz-maintainers: maintain
+      security-managers: read
+    visibility: public
+  - name: governance
+    teams:
+      lfdt-staff: maintain
+      multipaz-maintainers: maintain
+      security-managers: read
+    visibility: public
